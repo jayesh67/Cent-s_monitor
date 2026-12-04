@@ -30,5 +30,13 @@
   "format": "CENT@HOME",
   "state": "NOT LONGER AVAILABLE",
   "uni": "Università Ca' Foscari Venezia"
+ },
+ "CENT@HOME | Università degli studi di Padova | 17/12/2026": {
+  "city": "PADOVA",
+  "date": "17/12/2026",
+  "deadline": "11/12/2026",
+  "format": "CENT@HOME",
+  "state": "AVAILABLE SEATS",
+  "uni": "Università degli studi di Padova"
  }
 }
